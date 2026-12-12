@@ -1,197 +1,484 @@
-<!DOCTYPE HTML>
-<!--
-	Massively by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html>
-	<head>
-		<title>Online Portafolio</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-	</head>
-	<body class="is-preload">
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Sebastián Gamboa Bolaños — Soccer Coach</title>
+  <meta name="description" content="Sebastián Gamboa Bolaños — UNAFUT Licencia C soccer coach, athletic specialist and full-stack developer in San José, Costa Rica. Build the play from keeper to striker to scout the full profile.">
+  <meta name="theme-color" content="#04070e">
+  <meta property="og:title" content="Sebastián Gamboa Bolaños — Soccer Coach">
+  <meta property="og:description" content="Build the play from keeper to striker and score to scout the full profile.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%9A%BD%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,500;0,600;0,700;0,800;0,900;1,600;1,800;1,900&family=Barlow:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="assets/match/style.css">
+  <script>document.documentElement.classList.remove('no-js');</script>
+</head>
+<body>
 
-		<!-- Wrapper -->
-			<div id="wrapper" class="fade-in">
+  <!-- shared SVG defs -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="gShade" x1="0" y1="0" x2="0.35" y2="1">
+        <stop offset="0" stop-color="#fff" stop-opacity=".38"/>
+        <stop offset=".45" stop-color="#fff" stop-opacity="0"/>
+        <stop offset="1" stop-color="#000" stop-opacity=".28"/>
+      </linearGradient>
+    </defs>
+  </svg>
 
-				<!-- Intro -->
-					<div id="intro">
-						<h1>This is<br />
-						Me!</h1>
-						<p>I am a Web Developer working at Granicus, designing and implementing software solutions.
-						I also develop little projects in my personal time.
-						Here is some of my past work!</p>
-						<ul class="actions">
-							<li><a href="#header" class="button icon solid solo fa-arrow-down scrolly">Continue</a></li>
-						</ul>
-					</div>
+  <!-- ===================================================================
+       THE MATCH
+       =================================================================== -->
+  <section class="stadium" id="stadium" aria-label="Interactive play: pass from keeper to striker to learn about Sebastián">
+    <div class="stands" aria-hidden="true">
+      <div class="crowd a"></div>
+      <div class="crowd b"></div>
+      <div class="tiers"></div>
+      <div class="wave"></div>
+      <div class="flashes" id="flashes"></div>
+    </div>
 
-				<!-- Header -->
-					<header id="header">
-						<a href="index.html" class="logo">Sebastian Gamboa</a>
-					</header>
+    <header class="hud">
+      <div class="bug" aria-label="Scoreboard">
+        <div class="bug-live"><i></i>Live</div>
+        <div class="bug-team"><span class="crest">SG</span>SGB</div>
+        <div class="bug-score" aria-live="polite">
+          <span class="digit" id="scoreHome"><span>0</span></span>
+          <span class="sep">–</span>
+          <span class="digit" id="scoreAway"><span>0</span></span>
+        </div>
+        <div class="bug-team">RIV<span class="crest away">R</span></div>
+        <div class="bug-clock" id="clock">00:00</div>
+      </div>
+      <div class="hud-right">
+        <button class="chip-btn icon-only snd" id="soundBtn" type="button" aria-label="Mute crowd sound" aria-pressed="false">
+          <svg class="on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>
+          <svg class="off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="m16 9 6 6M22 9l-6 6"/></svg>
+        </button>
+        <a class="chip-btn" href="#report">
+          <span class="long">Scouting report</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+        </a>
+      </div>
+    </header>
 
-				<!-- Nav -->
-					<nav id="nav">
-						<ul class="links">
-							<li class="active"><a href="index.html">Past Projects</a></li>
-						</ul>
-						<ul class="icons">
-							<li><a href="https://twitter.com/sebasgamboa1127" class="icon brands fa-twitter"><span class="label">Twitter</span></a></li>
-							<li><a href="https://www.facebook.com/sebastian.gamboa.1217" class="icon brands fa-facebook-f"><span class="label">Facebook</span></a></li>
-							<li><a href="https://www.instagram.com/sebastian_gamboa27/" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
-							<li><a href="https://github.com/sebasgamboa27" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
-						</ul>
-					</nav>
+    <div class="arena" id="arena">
+      <div class="camera" id="camera">
+        <div class="stage" id="stage">
+          <div class="pitch" id="pitch">
+            <svg class="lines" id="lines" aria-hidden="true"></svg>
+            <svg class="trail" id="trail" aria-hidden="true"></svg>
+          </div>
+          <div class="sprites" id="sprites"></div>
+        </div>
+      </div>
 
-				<!-- Main -->
-					<div id="main">
+      <div class="ticker" role="status" aria-live="polite">
+        <div class="tk-tag">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 3a3 3 0 0 1 3 3v6a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3zM5 11a7 7 0 0 0 14 0M12 18v3"/></svg>
+          <span class="long">Commentary</span>
+        </div>
+        <div class="tk-text" id="ticker"><span class="min">00'</span><span>Floodlights on at Estadio Pura Vida…</span></div>
+      </div>
+    </div>
 
-						<!-- Featured Post -->
-							<article class="post featured">
-								<header class="major">
-									<h2><a href="https://github.com/sebasgamboa27/PathFinding-Visualizer-Angular">PathFinding Visualizer</a></h2>
-									<p>This is a path finding algortihm visualizer made with Angular. 
-										You can make walls, or choose a maze generating option, move the start and finish node around,
-										choose an algorithm, and watch how the algorithm finds the optimal path from the start to the 
-										finish node.
-									</p>
-								</header>
-								<a href="https://github.com/sebasgamboa27/PathFinding-Visualizer-Angular" class="image main"><video autoplay loop muted playsinline 
-									poster="images/pathfinder.jpg" width="100%" height="auto" src="images/pathfinder.mp4"></video></a>
-								<ul class="actions special">
-									<li><a href="https://github.com/sebasgamboa27/PathFinding-Visualizer-Angular" class="button large">View Code</a></li>
-								</ul>
-							</article>
+    <aside class="panel" aria-label="Player card">
+      <article class="card" id="card">
+        <div class="card-body" id="cardBody"></div>
+        <div class="card-foot" id="cardFoot"></div>
+      </article>
+    </aside>
 
-						<!-- Posts -->
-							<section class="posts">
-								<article>
-									<header>
-										<h2><a href="https://github.com/sebasgamboa27/PokerStars_Tournaments"></a>Poker Tournament Results<br />
-										</a></h2>
-									</header>
-									<a href="https://github.com/sebasgamboa27/PokerStars_Tournaments" class="image fit"><img src="images/poker.jpg" alt="" /></a>
-									<p>Web app made with Angular, displays and stores data from Poker tournaments for easy manipulation. 
-										Implements and uses a backend server made with Node.js, using a mssql database.
-									</p>
-									<ul class="actions special">
-										<li><a href="https://github.com/sebasgamboa27/PokerStars_Tournaments" class="button">View Code</a></li>
-									</ul>
-								</article>
-								<article>
-									<header>
-										<h2><a href="https://github.com/sebasgamboa27/RayTracing-Analisis-de-Algoritmos">Ray Tracing ilumination<br />
-										</a></h2>
-									</header>
-									<a href="https://github.com/sebasgamboa27/RayTracing-Analisis-de-Algoritmos" class="image fit"><img src="images/pathtracing.jpg" alt="" /></a>
-									<p>Ray tracing dynamic ilumination of a 2D image made with Python, using the Pygame library.</p>
-									<ul class="actions special">
-										<li><a href="https://github.com/sebasgamboa27/RayTracing-Analisis-de-Algoritmos" class="button">View Code</a></li>
-									</ul>
-								</article>
-								<article>
-									<header>
-										<h2><a href="https://github.com/sebasgamboa27/Genetic_Algorithm_PathFinding">Genetic Algorithm Maze Solver<br />
-										</a></h2>
-									</header>
-									<a href="https://github.com/sebasgamboa27/Genetic_Algorithm_PathFinding" class="image fit"><img src="images/maze.jpg" alt="" /></a>
-									<p>Implementation of a genetic algorithm using markov chains (machine learning), to make a population learn by themselves how to solve a maze, 
-										made with Python, using the Pygame library.</p>
-									<ul class="actions special">
-										<li><a href="https://github.com/sebasgamboa27/Genetic_Algorithm_PathFinding" class="button">View Code</a></li>
-									</ul>
-								</article>
-								<article>
-									<header>
-										<h2><a href="https://github.com/sebasgamboa27/Sorting-algorithms-visualizer">Sorting Algorithm Visualizer<br />
-										</a></h2>
-									</header>
-									<a href="https://github.com/sebasgamboa27/Sorting-algorithms-visualizer" class="image fit"><img src="images/sorting.jpg" alt="" /></a>
-									<p>A sorting algorithm visualizer made with Python. Choose an algorithm and watch the lines sort by size and color.</p>
-									<ul class="actions special">
-										<li><a href="https://github.com/sebasgamboa27/Sorting-algorithms-visualizer" class="button">View Code</a></li>
-									</ul>
-								</article>
-								<article>
-									<header>
-										<h2><a href="https://github.com/sebasgamboa27/Tic-Tac-Toe-Angular">Tic Tac Toe<br /></a></h2>
-									</header>
-									<a href="https://github.com/sebasgamboa27/Tic-Tac-Toe-Angular" class="image fit"><img src="images/tictac.jpg" alt="" /></a>
-									<p>A tic tac toe web app made with Angular, with an AI with customizable levels of difficulty, uses the minmax algorithm for the AI.</p>
-									<ul class="actions special">
-										<li><a href="https://github.com/sebasgamboa27/Tic-Tac-Toe-Angular" class="button">View Code</a></li>
-									</ul>
-								</article>
-								<article>
-									<header>
-										
-										<h2><a href="https://github.com/sebasgamboa27/Beat-Maker-Angular">Online Piano<br /></a></h2>
-									</header>
-									<a href="https://github.com/sebasgamboa27/Beat-Maker-Angular" class="image fit"><img src="images/beat.jpg" alt="" /></a>
-									<p>A web app made with Angular, that uses the Tone.js library to create a functioning piano with various cool effects, you can record what you play, and hear it 
-										play back exactly how you recorded it.</p>
-									<ul class="actions special">
-										<li><a href="https://github.com/sebasgamboa27/Beat-Maker-Angular" class="button">View Code</a></li>
-									</ul>
-								</article>
-							</section>
+    <div class="lights" aria-hidden="true">
+      <div class="beam l"></div>
+      <div class="beam r"></div>
+      <div class="tower l"></div>
+      <div class="tower r"></div>
+    </div>
 
-						<!-- Footer -->
-							<footer>
-								
-							</footer>
+    <div class="goal-fx" id="goalFx" aria-hidden="true">
+      <div class="gfx-flash"></div>
+      <div class="gfx-rays"></div>
+      <div class="gfx-center">
+        <div class="gfx-word"><span style="--i:0">¡</span><span style="--i:1">G</span><span style="--i:2">o</span><span style="--i:3">o</span><span style="--i:4">o</span><span style="--i:5">l</span><span style="--i:6">!</span></div>
+        <div class="gfx-sub" id="goalSub">Sebas</div>
+      </div>
+    </div>
+    <canvas class="confetti" id="confetti" aria-hidden="true"></canvas>
+  </section>
 
-					</div>
+  <!-- ===================================================================
+       SCOUTING REPORT — full profile
+       =================================================================== -->
+  <main class="report" id="report">
+    <div class="wrap">
 
-				<!-- Footer -->
-					<footer id="footer">
-						<section>
-							<h3>Social</h3>
-							<ul class="icons alt">
-								<li><a href="https://twitter.com/sebasgamboa1127" class="icon brands fa-twitter"><span class="label">Twitter</span></a></li>
-								<li><a href="https://www.facebook.com/sebastian.gamboa.1217" class="icon brands fa-facebook-f"><span class="label">Facebook</span></a></li>
-								<li><a href="https://www.instagram.com/sebastian_gamboa27/" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
-								<li><a href="https://github.com/sebasgamboa27" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
-							</ul>
-							<form action="mailto:gamboasebas@gmail.com" method="post" enctype="text/plain">
-								<div class="fields">
-									<div class="field">
-										<label for="name">Name</label>
-										<input type="text" name="name" id="name">
-									</div>
-									<div class="field">
-										<label for="email">Email</label>
-										<input type="text" name="email" id="email">
-									</div>
-									<div class="field">
-										<label for="message">Message</label>
-										<textarea name="message" id="message" rows="3"></textarea>
-									</div>
-								</div>
-								<ul class="actions">
-									<li><input type="submit" value="Send Message"></li>
-								</ul>
-							</form>
-						</section>
-					</footer>
+      <section class="r-hero">
+        <p class="eyebrow reveal">Scouting report · 2026</p>
+        <h2 class="reveal" style="--rd:.08s">Sebastián <span>Gamboa Bolaños</span></h2>
+        <p class="r-role reveal" style="--rd:.16s">Soccer Coach · Athletic Specialist · Full-Stack Developer</p>
+        <p class="r-lede reveal" style="--rd:.24s">
+          UNAFUT Licencia C soccer coach at Academia Soccer Campos, committed to developing players’ technical skills,
+          game understanding and character. Alongside the pitch, I bring 5+ years of software engineering at IBM, Kyndryl,
+          Granicus and Konrad Group, where I learned to plan structured work, communicate clearly, set measurable goals and
+          monitor performance with data. I also design and build soccer platforms end to end.
+        </p>
+        <ul class="chips r-meta reveal" style="--rd:.3s">
+          <li>San José, Costa Rica</li>
+          <li>Bilingual · English / Spanish</li>
+          <li>UNAFUT Licencia C</li>
+        </ul>
 
-				
+        <div class="stats reveal">
+          <div class="stat"><b>2026</b><span>Coaching at Academia Soccer Campos</span></div>
+          <div class="stat"><b>5+</b><span>Years in professional agile, cross-functional teams</span></div>
+          <div class="stat"><b>3</b><span>Languages: Spanish, English, French</span></div>
+          <div class="stat"><b>Lic.&nbsp;C</b><span>UNAFUT soccer coaching license</span></div>
+        </div>
+      </section>
 
-			</div>
+      <!-- 01 — ON THE PITCH -->
+      <section class="sec" aria-labelledby="h-pitch">
+        <header class="sec-h reveal">
+          <span class="no">01</span>
+          <h3 id="h-pitch">On the pitch</h3>
+          <p>Soccer &amp; athletic experience</p>
+        </header>
 
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/jquery.scrollex.min.js"></script>
-			<script src="assets/js/jquery.scrolly.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
+        <div class="grid-2">
+          <article class="panel-card feature reveal">
+            <span class="pc-tag">2026 — Present</span>
+            <h4>Soccer Coach</h4>
+            <p class="where"><b>Academia Soccer Campos</b> · Costa Rica</p>
+            <p class="quote">Led by Andrey Campos, former Costa Rican First Division player.</p>
+            <ul class="b">
+              <li>Organize, prepare and conduct team and individual practice, training and competition sessions under the guidance of a former first-division professional.</li>
+              <li>Design and implement age-appropriate drills, technical exercises and conditioning routines to improve players’ athletic performance, ball control, passing and game understanding.</li>
+              <li>Monitor each player’s progress and give individual feedback, supporting their development as athletes and as students.</li>
+              <li>Promote discipline, sportsmanship and a safe, positive training environment; communicate with parents about player progress and schedules.</li>
+            </ul>
+          </article>
 
-	</body>
+          <article class="panel-card reveal" style="--rd:.08s">
+            <span class="pc-tag">Coaching license</span>
+            <h4>Licencia C — UNAFUT</h4>
+            <p class="where"><b>UNAFUT</b> · Costa Rica</p>
+            <p class="p">Soccer coaching license issued by UNAFUT, Costa Rica.</p>
+          </article>
+
+          <article class="panel-card reveal" style="--rd:.12s">
+            <span class="pc-tag">2026 — Present</span>
+            <h4>Creator — Mundo Soccer &amp; 2 Toques</h4>
+            <p class="where"><b>Independent project</b> · Costa Rica</p>
+            <p class="p">A soccer news and community website and a soccer field-booking platform for local players and teams. I own both end to end: product design, full-stack development and architecture decisions.</p>
+          </article>
+
+          <article class="panel-card reveal" style="--rd:.16s">
+            <span class="pc-tag">2026</span>
+            <h4>Creator — World Cup 2026 Predictor</h4>
+            <p class="where"><b>Personal project</b> · Online</p>
+            <p class="p">Built a World Cup 2026 score-prediction web app, combining soccer knowledge of teams, form and tactics with match analysis for fans.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- 02 — TOOLKIT -->
+      <section class="sec" aria-labelledby="h-kit">
+        <header class="sec-h reveal">
+          <span class="no">02</span>
+          <h3 id="h-kit">Coaching toolkit</h3>
+          <p>Core skills</p>
+        </header>
+        <div class="grid-3">
+          <article class="panel-card reveal">
+            <span class="pc-tag">Coaching</span>
+            <ul class="mini-list">
+              <li>Team practice &amp; training planning</li>
+              <li>Individual player development</li>
+              <li>Game strategy &amp; tactics</li>
+              <li>Competition preparation</li>
+              <li>Conditioning programs &amp; training routines</li>
+              <li>Athletic performance monitoring</li>
+            </ul>
+          </article>
+          <article class="panel-card reveal" style="--rd:.08s">
+            <span class="pc-tag">Student-athlete support</span>
+            <ul class="mini-list">
+              <li>Academic progress monitoring</li>
+              <li>Mentoring &amp; motivation</li>
+              <li>Sportsmanship &amp; team culture</li>
+              <li>Safe practice environment</li>
+              <li>Communication with families &amp; staff</li>
+            </ul>
+          </article>
+          <article class="panel-card reveal" style="--rd:.16s">
+            <span class="pc-tag">Transferable</span>
+            <ul class="mini-list">
+              <li>Leadership &amp; teamwork</li>
+              <li>Organization &amp; scheduling</li>
+              <li>Data-driven performance tracking</li>
+              <li>Bilingual communication (English / Spanish)</li>
+              <li>Digital &amp; video-analysis tools</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- 03 — SOFTWARE CAREER -->
+      <section class="sec" aria-labelledby="h-dev">
+        <header class="sec-h reveal">
+          <span class="no">03</span>
+          <h3 id="h-dev">Off the pitch: software career</h3>
+          <p>5+ years · agile, cross-functional teams</p>
+        </header>
+
+        <div class="timeline">
+          <article class="tl reveal">
+            <div class="when">Mar 2026 — Present<span class="co">Konrad Group</span><span class="loc">San José, Costa Rica</span></div>
+            <div>
+              <h4>Full-Stack Developer II</h4>
+              <ul class="b">
+                <li>Full-stack development of client web solutions with React, Angular and Python.</li>
+                <li>AI development: completed Microsoft’s Azure AI training and passed the AI-103 exam, earning Microsoft Certified: Azure AI Apps and Agents Developer Associate.</li>
+                <li>Work in an agile team, planning in short cycles and giving and receiving feedback constantly — the same rhythm used in weekly training plans.</li>
+              </ul>
+              <ul class="chips"><li>React</li><li>Angular</li><li>Python</li><li>Azure AI</li><li>Agile</li></ul>
+            </div>
+          </article>
+
+          <article class="tl reveal">
+            <div class="when">May 2025 — Feb 2026<span class="co">Granicus</span><span class="loc">Costa Rica</span></div>
+            <div>
+              <h4>Web Developer</h4>
+              <ul class="b">
+                <li>Developed client websites using vanilla HTML, JavaScript and advanced CSS features.</li>
+                <li>Used design tools like Figma to adapt and implement designs for new and existing client websites.</li>
+                <li>Used Docker to set up containers and development environments.</li>
+                <li>Followed Scrum methodology, organizing goals, sessions and reviews with the team to deliver client websites on schedule.</li>
+              </ul>
+              <ul class="chips"><li>HTML</li><li>JavaScript</li><li>CSS</li><li>Figma</li><li>Docker</li><li>Scrum</li></ul>
+            </div>
+          </article>
+
+          <article class="tl reveal">
+            <div class="when">Sep 2022 — May 2025<span class="co">Kyndryl</span><span class="loc">Costa Rica</span></div>
+            <div>
+              <h4>Software Engineer</h4>
+              <ul class="b">
+                <li>Developed and automated complex workflows using Python, Golang and MongoDB, optimizing operational efficiency across multiple projects.</li>
+                <li>Designed and implemented containerized applications with Docker, leveraging Kubernetes for orchestration and scalability.</li>
+                <li>Managed and secured sensitive data by administering a HashiCorp Vault cluster, following strict security and compliance practices.</li>
+                <li>Collaborated in cross-functional teams to deliver end-to-end solutions, integrating automation scripts with existing infrastructure and monitoring performance.</li>
+              </ul>
+              <ul class="chips"><li>Python</li><li>Go</li><li>MongoDB</li><li>Docker</li><li>Kubernetes</li><li>HashiCorp Vault</li></ul>
+            </div>
+          </article>
+
+          <article class="tl reveal">
+            <div class="when">Jun 2021 — Sep 2022<span class="co">IBM</span><span class="loc">Costa Rica</span></div>
+            <div>
+              <h4>Software Developer</h4>
+              <ul class="b">
+                <li>Designed and developed user-friendly frontend applications using Angular, enhancing client and internal workflows.</li>
+                <li>Created and maintained backend services and automation scripts in Python, integrating MongoDB and SQL databases.</li>
+                <li>Built and deployed containerized applications using Docker, streamlining the development and deployment process.</li>
+                <li>Worked directly with clients and other developers to design scalable frontend solutions and explain them clearly to non-technical audiences.</li>
+              </ul>
+              <ul class="chips"><li>Angular</li><li>TypeScript</li><li>Python</li><li>MongoDB</li><li>SQL</li><li>Docker</li></ul>
+            </div>
+          </article>
+
+          <article class="tl reveal">
+            <div class="when">Nov 2020 — Jun 2021<span class="co">Presidencia de la República</span><span class="loc">San José, Costa Rica</span></div>
+            <div>
+              <h4>Web Developer</h4>
+              <ul class="b">
+                <li>Designed and developed a web application using Angular and SQL Server to manage and view personnel and inventory data efficiently.</li>
+                <li>Integrated the application with the existing server environment, ensuring seamless deployment and compatibility.</li>
+                <li>Implemented Azure Active Directory for secure user authentication and streamlined login management.</li>
+                <li>Automated server-side processes with Python cron-job scripts for scheduled tasks and data synchronization.</li>
+              </ul>
+              <ul class="chips"><li>Angular</li><li>SQL Server</li><li>Azure AD</li><li>Python</li></ul>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 04 — TECH STACK -->
+      <section class="sec" aria-labelledby="h-stack">
+        <header class="sec-h reveal">
+          <span class="no">04</span>
+          <h3 id="h-stack">Tech stack</h3>
+          <p>The tools behind the data-driven approach</p>
+        </header>
+        <ul class="stack reveal" style="list-style:none;margin:0;padding:0">
+          <li style="--c:#e4ff3a">Python</li>
+          <li style="--c:#ffd166">JavaScript / TypeScript</li>
+          <li style="--c:#e5383b">Angular</li>
+          <li style="--c:#61dafb">React</li>
+          <li style="--c:#6ee7b7">Node.js</li>
+          <li style="--c:#7dd3fc">Go</li>
+          <li style="--c:#fb923c">Java</li>
+          <li style="--c:#a5b4fc">C / C++</li>
+          <li style="--c:#f0abfc">SQL</li>
+          <li style="--c:#86efac">MongoDB</li>
+          <li style="--c:#60a5fa">Docker</li>
+          <li style="--c:#93c5fd">Kubernetes</li>
+          <li style="--c:#fde68a">HashiCorp Vault</li>
+          <li style="--c:#38bdf8">Azure / Azure AI</li>
+          <li style="--c:#f472b6">Figma</li>
+        </ul>
+      </section>
+
+      <!-- 05 — PROJECTS -->
+      <section class="sec" aria-labelledby="h-proj">
+        <header class="sec-h reveal">
+          <span class="no">05</span>
+          <h3 id="h-proj">Side projects</h3>
+          <p>Built in my own time · code on GitHub</p>
+        </header>
+        <div class="projects">
+          <a class="proj wide reveal" href="https://github.com/sebasgamboa27/PathFinding-Visualizer-Angular" target="_blank" rel="noopener">
+            <span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            <div class="media"><video autoplay loop muted playsinline preload="metadata" poster="images/pathfinder.jpg" src="images/pathfinder.mp4"></video></div>
+            <div class="info">
+              <h4>PathFinding Visualizer</h4>
+              <p>Draw walls or generate a maze, move the start and finish nodes, pick an algorithm and watch it find the optimal path.</p>
+              <div class="tech"><span>Angular</span><span>TypeScript</span><span>Algorithms</span></div>
+            </div>
+          </a>
+          <a class="proj reveal" style="--rd:.08s" href="https://github.com/sebasgamboa27/PokerStars_Tournaments" target="_blank" rel="noopener">
+            <span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            <div class="media"><img src="images/poker.jpg" alt="Poker tournament results dashboard" loading="lazy"></div>
+            <div class="info">
+              <h4>Poker Tournament Results</h4>
+              <p>Stores and displays tournament data for easy analysis, backed by a Node.js server and an MSSQL database.</p>
+              <div class="tech"><span>Angular</span><span>Node.js</span><span>MSSQL</span></div>
+            </div>
+          </a>
+          <a class="proj reveal" href="https://github.com/sebasgamboa27/Tic-Tac-Toe-Angular" target="_blank" rel="noopener">
+            <span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            <div class="media"><img src="images/tictac.jpg" alt="Tic Tac Toe game board" loading="lazy"></div>
+            <div class="info">
+              <h4>Tic Tac Toe AI</h4>
+              <p>An opponent with adjustable difficulty, powered by the minimax algorithm.</p>
+              <div class="tech"><span>Angular</span><span>Minimax</span></div>
+            </div>
+          </a>
+          <a class="proj reveal" style="--rd:.08s" href="https://github.com/sebasgamboa27/Beat-Maker-Angular" target="_blank" rel="noopener">
+            <span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            <div class="media"><img src="images/beat.jpg" alt="Online piano keyboard interface" loading="lazy"></div>
+            <div class="info">
+              <h4>Online Piano</h4>
+              <p>A playable piano with effects; record a performance and hear it played back exactly as recorded.</p>
+              <div class="tech"><span>Angular</span><span>Tone.js</span></div>
+            </div>
+          </a>
+          <a class="proj reveal" style="--rd:.16s" href="https://github.com/sebasgamboa27/Genetic_Algorithm_PathFinding" target="_blank" rel="noopener">
+            <span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            <div class="media"><img src="images/maze.jpg" alt="Maze solved by a genetic algorithm" loading="lazy"></div>
+            <div class="info">
+              <h4>Genetic Maze Solver</h4>
+              <p>A population that learns to solve a maze on its own, using a genetic algorithm with Markov chains.</p>
+              <div class="tech"><span>Python</span><span>Pygame</span><span>ML</span></div>
+            </div>
+          </a>
+          <a class="proj reveal" href="https://github.com/sebasgamboa27/RayTracing-Analisis-de-Algoritmos" target="_blank" rel="noopener">
+            <span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            <div class="media"><img src="images/pathtracing.jpg" alt="Ray traced 2D lighting render" loading="lazy"></div>
+            <div class="info">
+              <h4>Ray Tracing Illumination</h4>
+              <p>Dynamic ray-traced lighting of a 2D scene.</p>
+              <div class="tech"><span>Python</span><span>Pygame</span></div>
+            </div>
+          </a>
+          <a class="proj wide reveal" style="--rd:.08s" href="https://github.com/sebasgamboa27/Sorting-algorithms-visualizer" target="_blank" rel="noopener">
+            <span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            <div class="media"><img src="images/sorting.jpg" alt="Sorting algorithm visualizer bars" loading="lazy"></div>
+            <div class="info">
+              <h4>Sorting Visualizer</h4>
+              <p>Pick an algorithm and watch the bars sort by size and color.</p>
+              <div class="tech"><span>Python</span></div>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- 06 — EDUCATION / CERTS / LANGUAGES -->
+      <section class="sec" aria-labelledby="h-edu">
+        <header class="sec-h reveal">
+          <span class="no">06</span>
+          <h3 id="h-edu">Education &amp; certifications</h3>
+          <p>Licenses · certifications · languages</p>
+        </header>
+        <div class="grid-3">
+          <article class="panel-card reveal">
+            <span class="pc-tag">Education</span>
+            <div class="jobs" style="margin-top:4px">
+              <div class="job"><h4>Computer Science</h4><span class="when">TEC · Instituto Tecnológico de Costa Rica</span><p>Where my engineering foundations were built.</p></div>
+              <div class="job"><h4>Bachelor’s in Computer Engineering</h4><span class="when">ULACIT · San José · In progress</span><p>Studying alongside full-time work and coaching.</p></div>
+            </div>
+          </article>
+          <article class="panel-card reveal" style="--rd:.08s">
+            <span class="pc-tag">Licenses &amp; certifications</span>
+            <ul class="checks">
+              <li><span class="status">Licensed</span><span><strong>Licencia C — UNAFUT</strong><br>Soccer coaching license.</span></li>
+              <li><span class="status">Certified</span><strong>Microsoft Certified: Azure AI Apps and Agents Developer Associate (AI-103)</strong></li>
+            </ul>
+            <p class="sub">Udemy certifications</p>
+            <ul class="mini-list">
+              <li>Complete Python Developer in 2021</li>
+              <li>Python REST APIs with Flask, Docker &amp; AWS DevOps</li>
+              <li>Unit Testing &amp; Test-Driven Development in Python</li>
+              <li>Kubernetes Mastery</li>
+              <li>Microservices Architecture</li>
+            </ul>
+          </article>
+          <article class="panel-card reveal" style="--rd:.16s">
+            <span class="pc-tag">Languages</span>
+            <div class="langs" style="margin-top:6px">
+              <div class="lang"><b>Spanish</b><span class="meter"><i style="width:100%"></i></span><small>Native</small></div>
+              <div class="lang"><b>English</b><span class="meter"><i style="width:92%"></i></span><small>Fluent</small></div>
+              <div class="lang"><b>French</b><span class="meter"><i style="width:25%"></i></span><small>Beginner</small></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section class="contact reveal" id="contact" aria-labelledby="h-contact">
+        <p class="eyebrow">Full time · let’s talk</p>
+        <h3 id="h-contact">Let’s talk <em>football.</em></h3>
+        <p>Looking for a coach who plans sessions like an engineer and supports players like a mentor? I’d love to hear about your program.</p>
+        <div class="socials">
+          <a class="social" href="tel:+50683903321">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>+506 8390-3321
+          </a>
+          <a class="social" href="mailto:gamboasebas@gmail.com">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg>Email
+          </a>
+          <a class="social" href="https://www.linkedin.com/in/sebasti%C3%A1n-gamboa-bola%C3%B1os-32a310212/" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56z"/></svg>LinkedIn
+          </a>
+          <a class="social" href="https://github.com/sebasgamboa27" target="_blank" rel="noopener">
+            <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>GitHub
+          </a>
+          <a class="social" href="https://www.instagram.com/sebastian_gamboa27/" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r=".6" fill="currentColor"/></svg>Instagram
+          </a>
+        </div>
+      </section>
+
+      <footer class="site-foot">
+        <span>© 2026 Sebastián Gamboa Bolaños</span>
+        <span>Hand-built with HTML, CSS &amp; vanilla JS · ¡Pura vida!</span>
+      </footer>
+    </div>
+  </main>
+
+  <script src="assets/match/app.js"></script>
+</body>
 </html>
-
