@@ -51,7 +51,7 @@
     linkedin: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56z"/></svg>',
     github: '<svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>',
     instagram: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r=".6" fill="currentColor"/></svg>',
-    ball: '<svg class="ball-ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10.5" fill="#fff"/><path d="M12 7.4l4 2.9-1.5 4.7h-5L8 10.3z" fill="#141a26"/><path d="M12 1.6v3.2M21.8 9.2l-3 1M18.3 20.3l-1.9-2.6M5.7 20.3l1.9-2.6M2.2 9.2l3 1" stroke="#141a26" stroke-width="1.6"/></svg>',
+    ball: '<svg class="ball-ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10.5" fill="#fff"/><path d="M12 7.4l4 2.9-1.5 4.7h-5L8 10.3z" fill="#2a0a22"/><path d="M12 1.6v3.2M21.8 9.2l-3 1M18.3 20.3l-1.9-2.6M5.7 20.3l1.9-2.6M2.2 9.2l3 1" stroke="#2a0a22" stroke-width="1.6"/></svg>',
   };
 
   const LINKS = {
@@ -171,7 +171,7 @@
       <h2 class="t">Developing players, <em>not just teams</em></h2>
       <p class="m">Student-athlete support</p>
       <p class="p">I study, work full-time and coach, so I understand the balance between academics and athletics that student-athletes manage every week.</p>
-      <ul class="chips volt">
+      <ul class="chips hl">
         <li>Individual player development</li><li>Academic progress monitoring</li><li>Mentoring &amp; motivation</li>
         <li>Sportsmanship &amp; team culture</li><li>Safe practice environment</li><li>Communication with families &amp; staff</li>
       </ul>`,
@@ -190,7 +190,7 @@
       <h2 class="t">The coaching <em>toolkit</em></h2>
       <p class="m">Core skills</p>
       <p class="sub">On the pitch</p>
-      <ul class="chips volt">
+      <ul class="chips hl">
         <li>Practice &amp; training planning</li><li>Individual player development</li><li>Game strategy &amp; tactics</li>
         <li>Competition preparation</li><li>Conditioning programs</li><li>Performance monitoring</li>
       </ul>
@@ -209,7 +209,7 @@
         <li>AI development: completed Microsoft’s Azure AI training and passed the AI-103 exam, earning <strong>Azure AI Apps and Agents Developer Associate</strong>.</li>
         <li>Agile delivery in short cycles with constant feedback, the same rhythm as a weekly training plan.</li>
       </ul>
-      <ul class="chips volt"><li>React</li><li>Angular</li><li>Python</li><li>Azure AI</li></ul>`,
+      <ul class="chips hl"><li>React</li><li>Angular</li><li>Python</li><li>Azure AI</li></ul>`,
 
     rcm: () => `
       <p class="k">${kit(10)}Playmaker · Career</p>
@@ -595,11 +595,11 @@
     const sw = 7.5 * u, off = M * u;
     const lightA = portrait ? '50% 0%' : '22% 0%', lightB = portrait ? '50% 100%' : '78% 0%';
     pitch.style.backgroundImage = [
-      `radial-gradient(60% 55% at ${lightA}, rgba(255,255,225,.16), transparent 70%)`,
-      `radial-gradient(60% 55% at ${lightB}, rgba(255,255,225,.12), transparent 70%)`,
-      `radial-gradient(90% 80% at 50% 50%, transparent 55%, rgba(0,0,0,.28))`,
-      `repeating-linear-gradient(${portrait ? '0deg' : '90deg'}, rgba(255,255,255,.055) 0 ${sw}px, rgba(0,0,0,.04) ${sw}px ${2 * sw}px)`,
-      `linear-gradient(${portrait ? '180deg' : '180deg'}, #2b9a4c, #1f7e3c)`,
+      `radial-gradient(60% 55% at ${lightA}, rgba(255,228,246,.11), transparent 70%)`,
+      `radial-gradient(60% 55% at ${lightB}, rgba(255,228,246,.08), transparent 70%)`,
+      `radial-gradient(90% 80% at 50% 50%, transparent 55%, rgba(8,2,10,.4))`,
+      `repeating-linear-gradient(${portrait ? '0deg' : '90deg'}, rgba(255,235,248,.035) 0 ${sw}px, rgba(0,0,0,.05) ${sw}px ${2 * sw}px)`,
+      `linear-gradient(180deg, #3a1442, #250c2b)`,
     ].join(',');
     pitch.style.backgroundPosition = `0 0, 0 0, 0 0, ${portrait ? `0 ${off}px` : `${off}px 0`}, 0 0`;
 
@@ -711,11 +711,12 @@
   /* ------------------------------------------------------------------------
      Entities: players, ball, goals, LED board
      ------------------------------------------------------------------------ */
+  // colour coding: our team = wine, our keeper = mauve accent, opponents = yellow (keeper in black)
   const KITS = {
-    home: { shirt: '#e5383b', shorts: '#1d3fb0', socks: '#f2f4f7', num: '#ffffff', trim: '#ffffff' },
-    gk:   { shirt: '#d9ff3f', shorts: '#15171d', socks: '#d9ff3f', num: '#111111', trim: '#111111' },
-    away: { shirt: '#3a4660', shorts: '#1f2637', socks: '#3a4660', num: '#d6deef', trim: '#9fb0d0' },
-    agk:  { shirt: '#ff8a3d', shorts: '#1f2637', socks: '#ff8a3d', num: '#1a1a1a', trim: '#1a1a1a' },
+    home: { shirt: '#8c215f', shorts: '#2e0a25', socks: '#eadde5', num: '#ffffff', trim: '#eadde5' },
+    gk:   { shirt: '#dcaacb', shorts: '#2a0a22', socks: '#dcaacb', num: '#2a0a22', trim: '#2a0a22' },
+    away: { shirt: '#e8c23f', shorts: '#26212b', socks: '#e8c23f', num: '#2a1f06', trim: '#2a1f06' },
+    agk:  { shirt: '#24202a', shorts: '#24202a', socks: '#24202a', num: '#e8c23f', trim: '#e8c23f' },
   };
   const SKINS = ['#c98e66', '#a8714f', '#e0ac86', '#7d5137', '#d39b73', '#8c5a3c'];
   const HAIRS = ['#1b130e', '#2a1a10', '#3b2716', '#0f0f10', '#5a3a22'];
@@ -1400,7 +1401,7 @@
     const W = stadium.clientWidth, H = stadium.clientHeight;
     cv.width = W * dpr; cv.height = H * dpr;
     cx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    const cols = ['#e4ff3a', '#ffffff', '#e5383b', '#2b59c3', '#ffd166', '#e4ff3a'];
+    const cols = ['#dcaacb', '#ffffff', '#8c215f', '#4f1240', '#efdbe7', '#dcaacb'];
     const N = W < 700 ? 120 : 200;
     const P = [];
     for (let i = 0; i < N; i++) {

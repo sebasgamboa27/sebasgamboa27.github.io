@@ -192,14 +192,45 @@ Online Piano, Genetic Maze Solver, Ray Tracing Illumination, Sorting Visualizer.
 
 ---
 
+## 7b. Palette & colour coding — "sangre de toro"
+
+One primal tone (deep wine-violet), one accent, neutrals. **Everything returns to the wine.**
+Don't introduce new hues; if something needs to stand out, use the accent, and use it sparingly.
+
+| Token (`style.css :root`) | Value | Used for |
+|---|---|---|
+| `--bg` / `--bg-2` | `#0d0510` / `#150818` | Page and section backgrounds (near-black violet) |
+| `--wine` | `#4f1240` | **Primal tone**: glows, gradients, duotones |
+| `--wine-d` | `#33092a` | Deep wine shadows |
+| `--wine-hi` | `#8c215f` | Structure: bullets, timeline, tag pills, section numbers, commentary label, our kits |
+| `--accent` | `#dcaacb` (dusty mauve) | **Only** interactive/key highlights: pass rings, pass trail, CTA buttons, title highlight words, stat numbers, clock |
+| `--on-accent` | `#2a0a22` | Text on accent backgrounds |
+| `--red` / `--red-d` | `#7a1a52` / `#3f0c31` | Badges: LIVE, "New" (wine, despite the name) |
+| `--ink`, `--ink-2`, `--ink-3` | off-white with a pink cast | Text, secondary text, muted labels |
+
+Colour coding on the pitch (`KITS` in `app.js`):
+- **Our team** = wine shirts `#8c215f`, white numbers.
+- **Our keeper** = accent mauve (the start of every play).
+- **Opponents** = yellow `#e8c23f` with dark numbers; their keeper in black `#24202a` with yellow
+  numbers. Scorebug crest for RIV is yellow too (`.crest.away` in `style.css`). Yellow is the one
+  deliberate extra hue: it only lives on the opposition.
+- Pitch = dark violet `#3a1442 → #250c2b` with soft pink-white lines. Ball stays white.
+- Skin/hair tones are the only other colours (natural, not decorative).
+
+Images: project screenshots get a **light wine tint** (overlay `opacity: 0.5`, image
+`grayscale(0.45)`) so their own colours still show through, and full colour on hover
+(`.proj .media::before`, `.mini::before`). Raise the opacity/grayscale to tint harder, lower to soften.
+
+---
+
 ## 8. How to make common changes
 
 **Change a card's text** → edit `CARDS.<id>` in `app.js` (plain HTML template strings), then the
 matching report block in `index.html` (see section 4).
 
 Card building blocks (CSS classes already styled):
-`p.k` kicker · `h2.t` title (`<em>` = lime highlight) · `p.m` meta line · `p.p` paragraph ·
-`ul.b` bullets · `ul.chips` / `ul.chips.volt` tags · `div.facts > div.fact` stat tiles ·
+`p.k` kicker · `h2.t` title (`<em>` = accent highlight) · `p.m` meta line · `p.p` paragraph ·
+`ul.b` bullets · `ul.chips` / `ul.chips.hl` (wine-highlighted) tags · `div.facts > div.fact` stat tiles ·
 `div.jobs > div.job` (h4 + `.when` + p) · `ul.checks` with `span.status` pills ·
 `div.langs` (use `lang(name, %, level)`) · `p.quote`.
 
@@ -215,8 +246,9 @@ in `index.html`.
 
 **LED board text** → `BOARD_TEXT` in `app.js`.
 
-**Colors / fonts** → CSS variables at the top of `style.css` (`--volt` accent, `--red` kit, etc.).
-Fonts: Barlow Condensed (display) + Barlow (body) from Google Fonts.
+**Colors** → CSS variables at the top of `style.css` (see section 7b). Kit colours are in `KITS`,
+the pitch surface in `layout()` (`pitch.style.backgroundImage`), confetti in `confetti()` — all in `app.js`.
+**Fonts:** Barlow Condensed (display) + Barlow (body) from Google Fonts.
 
 **Sound levels** → `Sound` module in `app.js`: `ambience()` gain `0.36`, `cheer(p)`, `goal()`.
 Master gain `0.72` → compressor → tanh soft-clip. Measured: ambience ≈ −26 dB, pass cheer
@@ -259,6 +291,22 @@ Master gain `0.72` → compressor → tanh soft-clip. Measured: ambience ≈ −
 ---
 
 ## Changelog
+
+### 2026-12-13 — v3.1: lighter image tint, yellow opponents
+- Project screenshots: wine tint made lighter (overlay 0.85 → 0.5, grayscale 1 → 0.45) so the
+  images' own colours show through; still full colour on hover.
+- Opposition kits changed from grey to **yellow** (keeper in black with yellow numbers); RIV
+  scorebug crest yellow to match.
+
+### 2026-12-13 — v3: "sangre de toro" colour scheme
+- Whole site moved to one primal **wine-violet** with a single **dusty-mauve accent** and neutral
+  greys (see section 7b). Removed lime, red, blue, green, orange and the rainbow tech-stack dots.
+- Pitch is now dark violet with soft lines; our team in wine, our keeper in mauve, opponents grey.
+- Crowd, floodlights, LED board, scoreboard, goal celebration and confetti recoloured to match.
+- Structural details (bullets, timeline, tags, section numbers, commentary label) use `--wine-hi`
+  so the accent stays rare.
+- Project screenshots shown as a wine duotone; real colours on hover.
+- CSS variable `--volt` renamed to `--accent`; card chip class `.chips.volt` renamed `.chips.hl`.
 
 ### 2026-12-12 — v2: content revision for recruiters
 - Role line now **Soccer Coach · Athletic Specialist · Full-Stack Developer** (report hero, intro
