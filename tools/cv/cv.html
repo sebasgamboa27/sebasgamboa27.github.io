@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sebastián Gamboa Bolaños — CV</title>
+<!-- Source of Sebastian-Gamboa-Bolanos-CV.pdf. To rebuild: open in Chrome → Print → Save as PDF,
+     paper A4, margins None, "Background graphics" on. Facts must match PORTFOLIO.md §6. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap">
+<style>
+  @page { size: A4; margin: 0; }
+  :root { --purple: #941cf5; --ink: #3d3d3d; --grey: #6f6f6f; --side: #f2f2f2; }
+  * { box-sizing: border-box; }
+  html { background: linear-gradient(to right, #fff 70.6%, var(--side) 70.6%); }
+  body { margin: 0; font: 300 8.75pt/1.33 Roboto, Arial, sans-serif; color: var(--grey); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .page { display: grid; grid-template-columns: 70.6% 29.4%; width: 210mm; min-height: 297mm; }
+  main { padding: 9mm 8mm 6mm 13mm; }
+  aside { padding: 22mm 8mm 6mm 8mm; }
+  a { color: inherit; }
+  h1 { margin: 0; font: 700 21pt/1.1 Roboto, Arial, sans-serif; color: var(--purple); }
+  .role { margin: 6pt 0 5pt; font-weight: 500; font-size: 10.5pt; color: var(--ink); }
+  .summary { margin: 0; color: var(--grey); }
+  .summary b { font-weight: 500; color: var(--ink); }
+  h2 { margin: 11pt 0 5pt; font: 700 10.5pt/1 Roboto, Arial, sans-serif; letter-spacing: .02em; text-transform: uppercase; color: var(--purple); }
+  aside h2 { margin-top: 0; }
+  .stack { display: grid; grid-template-columns: auto 1fr; gap: 3pt 10pt; }
+  .stack span { font-weight: 500; color: var(--ink); font-size: 8.3pt; padding-top: 1pt; }
+  .stack ul { display: flex; flex-wrap: wrap; gap: 1pt 13pt; margin: 0; padding: 0; list-style: none; }
+  .stack li::before, .job li::before { content: "•"; margin-right: 6pt; color: var(--ink); }
+  .job { margin: 0 0 6.5pt; break-inside: avoid; }
+  .job h3 { margin: 0; font: 500 11.5pt/1.2 Roboto, Arial, sans-serif; color: var(--ink); }
+  .job .when { margin: .5pt 0 2pt; color: #8a8a8a; }
+  .job ul { margin: 0; padding: 0; list-style: none; }
+  .job li { display: grid; grid-template-columns: auto 1fr; margin: 0 0 1pt; }
+  .job li::before { margin-right: 7pt; }
+  aside section { margin: 0 0 14pt; }
+  .contact p { margin: 0 0 7pt; }
+  .contact a.mail { font-weight: 700; color: var(--purple); }
+  .edu p, .certs p { margin: 0 0 6pt; }
+  .edu b, .certs b { font-weight: 700; color: var(--ink); }
+  .certs .lbl { margin: 8pt 0 4pt; color: var(--grey); }
+  .certs ul { margin: 0; padding: 0; list-style: none; }
+  .certs li { margin: 0 0 5pt; }
+  .certs li a { font-weight: 700; color: var(--ink); }
+  .langs p { margin: 0 0 5pt; }
+  .langs b { font-weight: 700; color: var(--ink); }
+  @media screen { body { background: #888; padding: 20px 0; } .page { margin: 0 auto; background: linear-gradient(to right, #fff 70.6%, var(--side) 70.6%); box-shadow: 0 10px 40px rgba(0,0,0,.3); } html { background: #888; } }
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h1>Sebastián Gamboa Bolaños</h1>
+    <p class="role">Software Engineer</p>
+    <p class="summary">I am a software engineer with experience developing user-friendly frontend applications that interface with backend systems. Most recently I have acquired experience in the DevOps field, though I am looking to continue expanding my experience in the frontend/full-stack space.<br>
+      <b>Please visit <a href="https://sebasgamboa27.github.io">my github portfolio</a> to see some of my past work.</b></p>
+
+    <h2>Tech stack</h2>
+    <div class="stack">
+      <span>Professional</span>
+      <ul><li>Python</li><li>Javascript / Typescript</li><li>Angular / React</li><li>Golang</li><li>SQL</li><li>MongoDB</li></ul>
+      <span>Academic / personal</span>
+      <ul><li>C/C++ (university)</li><li>Java</li><li>Node.JS</li></ul>
+    </div>
+
+    <h2>Experience</h2>
+    <div class="job">
+      <h3>Full-Stack Developer II, Konrad Group</h3>
+      <p class="when">March 2026 - Present</p>
+      <ul>
+        <li>Full-stack development of client web solutions with React, Angular and Python.</li>
+        <li>Applied AI (Azure AI, LLM agents): completed Microsoft’s Azure AI training and passed the AI-103 exam, earning Microsoft Certified: Azure AI Apps and Agents Developer Associate.</li>
+        <li>Worked in an agile team, planning in short cycles with constant feedback.</li>
+      </ul>
+    </div>
+    <div class="job">
+      <h3>Web Developer, Granicus</h3>
+      <p class="when">May 2025 - February 2026</p>
+      <ul>
+        <li>Developed client websites using vanilla HTML, JavaScript, and advanced CSS features.</li>
+        <li>Utilized design tools like Figma to adapt and implement designs for new and existing client websites.</li>
+        <li>Used Docker to set up containers and development environments.</li>
+        <li>Followed Scrum methodology for agile project management.</li>
+      </ul>
+    </div>
+    <div class="job">
+      <h3>Software Engineer, KYNDRYL</h3>
+      <p class="when">September 2022 - May 2025</p>
+      <ul>
+        <li>Developed and automated complex workflows using Python, Golang, and MongoDB, optimizing operational efficiency across multiple projects.</li>
+        <li>Designed and implemented containerized applications with Docker, leveraging Kubernetes for orchestration and scalability.</li>
+        <li>Managed and secured sensitive data by administering a HashiCorp Vault cluster, ensuring compliance with security best practices.</li>
+        <li>Collaborated in cross-functional teams to deliver end-to-end solutions, integrating automation scripts with existing infrastructure and monitoring performance.</li>
+      </ul>
+    </div>
+    <div class="job">
+      <h3>Software Developer, IBM</h3>
+      <p class="when">June 2021 - September 2022</p>
+      <ul>
+        <li>Designed and developed user-friendly frontend applications using Angular, enhancing client and internal workflows.</li>
+        <li>Created and maintained backend services and automation scripts in Python, integrating MongoDB and SQL databases.</li>
+        <li>Built and deployed containerized applications using Docker, streamlining the development and deployment process.</li>
+        <li>Collaborated with clients and other developers to design scalable frontend solutions, ensuring seamless integration between frontend and backend systems.</li>
+      </ul>
+    </div>
+    <div class="job">
+      <h3>Web Developer, Presidencia de la República</h3>
+      <p class="when">November 2020 - June 2021</p>
+      <ul>
+        <li>Designed and developed a web application using Angular and SQL Server to manage and view personnel and inventory data efficiently.</li>
+        <li>Integrated the application with the existing server environment, ensuring seamless deployment and compatibility.</li>
+        <li>Implemented Azure Active Directory for secure user authentication and streamlined login management.</li>
+        <li>Automated server-side processes using Python to create and maintain cron job scripts for scheduled tasks and data synchronization.</li>
+      </ul>
+    </div>
+  </main>
+
+  <aside>
+    <section class="contact">
+      <h2>Contact</h2>
+      <p><a class="mail" href="mailto:gamboasebas@gmail.com">gamboasebas@gmail.com</a></p>
+      <p>+506 8390-3321</p>
+      <p><a href="https://www.linkedin.com/in/sebasti%C3%A1n-gamboa-bola%C3%B1os-32a310212/">LinkedIn</a></p>
+      <p><a href="https://sebasgamboa27.github.io">Github</a></p>
+    </section>
+
+    <section class="edu">
+      <h2>Education</h2>
+      <p><b>Instituto Tecnológico de Costa Rica</b><br>Computer Science</p>
+      <p><b>ULACIT, San José</b><br>Bachelor’s in Computer Engineering (In progress)</p>
+    </section>
+
+    <section class="certs">
+      <h2>Certifications</h2>
+      <p><b>Microsoft Certified: Azure AI Apps and Agents Developer Associate (AI-103)</b></p>
+      <p><b>UNAFUT C Licence (Licencia C)</b><br>Soccer coaching license</p>
+      <p class="lbl">Udemy Certifications</p>
+      <ul>
+        <li><a href="http://udemy.com/certificate/UC-24182816-4f9b-450c-a53b-63a276c410bf/">Complete Python Developer in 2021</a></li>
+        <li><a href="http://udemy.com/certificate/UC-6c3911fd-2364-4dcf-b473-b13fb5079c95/">Python REST APIs with Flask, Docker and AWS DevOps</a></li>
+        <li><a href="http://udemy.com/certificate/UC-0f7cade0-92f2-4a6a-b614-94d8eefa4866/">Unit Testing and Test Driven Development in Python</a></li>
+        <li><a href="http://udemy.com/certificate/UC-60bfc2ac-fbe5-41cb-a0a6-179c18fd72b2/">Kubernetes Mastery</a></li>
+        <li><a href="http://udemy.com/certificate/UC-ea367f55-ada7-4289-a1c5-a2d43c9f5b8c/">Microservices Architecture</a></li>
+      </ul>
+    </section>
+
+    <section class="langs">
+      <h2>Languages</h2>
+      <p><b>English</b></p>
+      <p><b>Spanish</b></p>
+      <p><b>French</b> (beginner)</p>
+    </section>
+  </aside>
+</div>
+</body>
+</html>
