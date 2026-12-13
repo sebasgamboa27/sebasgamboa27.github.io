@@ -1,0 +1,21 @@
+# Runs the engine tests (determinism, AI rules, projection, content) on every push and PR.
+# GitHub Pages still deploys the site straight from master; this workflow only checks it.
+name: test
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]   # same golden hashes on every OS
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node --test "tests/*.test.mjs"
+      - run: node tools/build-report.mjs --check
