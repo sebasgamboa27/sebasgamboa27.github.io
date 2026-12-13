@@ -1,0 +1,6 @@
+# Keep LF everywhere so generated files (index.html) compare equal on every OS
+* text=auto eol=lf
+*.pdf binary
+*.jpg binary
+*.avif binary
+*.mp4 binary
