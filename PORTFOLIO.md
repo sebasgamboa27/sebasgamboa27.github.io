@@ -355,8 +355,10 @@ Master gain `0.72` → compressor → tanh soft-clip.
 - [ ] Real-device frame times: open `?debug=1` on a phone and a desktop and note median/p95;
       publish them in `profile.js` → `engine` if wanted.
 - [ ] GitHub profile clean-up (review P1-7): drafts are in `../github-drafts/` for Sebastián to apply.
-- [ ] C++ match-AI sandbox (review N1): repo at `~/Documents/Programming/match-ai-sandbox`.
-      Put it on the site only once a phase is finished and Sebastián decides to publish it.
+- [ ] C++ match-AI sandbox (review N1): **done** (phases 1–7, except the optional Unity viewer),
+      public at https://github.com/sebasgamboa27/match-ai-sandbox, local copy in
+      `~/Documents/Programming/match-ai-sandbox`. Not on this site yet: Sebastián decides whether to
+      add it (and whether to publish its WebAssembly viewer with GitHub Pages).
 - [x] ~~Delete unused old-template assets~~ (done 2026-12-13).
 - [x] ~~Commit & push to `master` to publish~~ (already published as `03e6b77`).
 - [x] Recruiter review (kept locally): everything except the role-specific items is done
@@ -365,6 +367,14 @@ Master gain `0.72` → compressor → tanh soft-clip.
 ---
 
 ## Changelog
+
+### 2026-12-14 — C++ match-AI sandbox (separate repo)
+- New public repo `match-ai-sandbox`: deterministic 11 v 11 simulation in C++20 (60 Hz physics and
+  steering, 4 Hz decisions), a flat `decide()` refactored into a utility AI + state machines + a
+  goalkeeper behaviour tree, Dear ImGui debug viewer, CLI, Catch2 tests, ASan/UBSan, clang-tidy,
+  clang-format, WebAssembly build and a batch-statistics script. CI proves identical state hashes
+  on GCC, Clang, MSVC, Apple Clang and WebAssembly. Nothing on this site changed; the GitHub
+  profile drafts now list the repo.
 
 ### 2026-12-13 — v4: recruiter-review items applied (all except the role-specific ones)
 Source: a recruiter-lens review (kept locally, not in the repo; item IDs like P1-4 refer to it).
